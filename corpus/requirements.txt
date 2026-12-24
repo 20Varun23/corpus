@@ -28,3 +28,4 @@ wheel==0.41.2
 celery
 dotenv
 redis
+django-allauth[socialaccount]==65.23.1

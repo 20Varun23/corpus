@@ -35,7 +35,10 @@ urlpatterns = [
         name="ckeditor_browse",
     ),
     path("admin/", admin.site.urls),
+
     path("accounts/", include("accounts.urls")),
+    path("accounts/", include("allauth.urls")), # using same main route to use for other socials like /google and future providers
+
     path("", include("pages.urls")),
     path("embedathon/", include("embedathon.urls")),
     path("diodexcelerate/", include("diodexcelerate.urls")),
